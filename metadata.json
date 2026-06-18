@@ -1,0 +1,6 @@
+{
+  "name": "Privacy Leak Detector",
+  "description": "An interactive privacy scanner for mobile apps that evaluates security risks, simulates network behaviors, benchmarks by category, and suggests safer design alternatives with clear user guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
